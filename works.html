@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#dfefff" />
+    <meta name="description" content="Selected infrastructure, security and GenAI projects by Swapnil Netankar." />
+    <title>Selected Work — Swapnil Netankar</title>
+    <link rel="stylesheet" href="./src/site.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js" defer></script>
+    <script src="./src/site.js" defer></script>
+  </head>
+  <body>
+    <div class="site-shell inner-shell" data-page="works">
+      <header class="site-header">
+        <div class="header-left">
+          <a class="site-brand" href="./index.html" aria-label="Swapnil Netankar home"><span class="brand-mark">SN</span><span>Swapnil</span></a>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><i></i><i></i></button>
+          <nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="./index.html"><small>1</small>Home</a><a href="./about.html"><small>2</small>About</a><a class="is-current" aria-current="page" href="./works.html"><small>3</small>Works</a><a href="./contact.html"><small>4</small>Contact</a></nav>
+        </div>
+        <div class="header-right"><span class="location-label">Panvel, India</span><a class="header-contact" href="./contact.html">Contact <span>↗</span></a></div>
+      </header>
+
+      <main class="works-main">
+        <section class="works-intro page-reveal" aria-labelledby="works-title">
+          <h1 id="works-title">Selected work</h1>
+          <p>Infrastructure, security and applied AI in practice.</p>
+        </section>
+        <section class="featured-work" aria-label="Featured projects">
+          <article class="work-card page-reveal" id="meraki">
+            <a class="work-card-link" href="#project-03" aria-label="Read about Meraki infrastructure installation and setup">
+              <img src="./assets/project-meraki.png" alt="Neatly installed network switches and blue cabling in a modern server cabinet" loading="lazy" />
+              <div class="work-card-copy"><span>03 · NETWORK</span><h2>Meraki infrastructure<br />installation &amp; setup</h2><b>↘</b></div>
+            </a>
+          </article>
+          <article class="work-card page-reveal" id="onedrive-rag">
+            <a class="work-card-link" href="#project-06" aria-label="Read about OneDrive data to RAG">
+              <img src="./assets/project-rag.png" alt="Cloud folders and documents flowing into a private search workspace" loading="lazy" />
+              <div class="work-card-copy"><span>06 · GENAI</span><h2>OneDrive data<br />to RAG</h2><b>↘</b></div>
+            </a>
+          </article>
+          <article class="work-card page-reveal" id="media-server">
+            <a class="work-card-link" href="#project-07" aria-label="Read about the in-house media server">
+              <img src="./assets/project-media.png" alt="Compact media server beside a display of landscape video thumbnails" loading="lazy" />
+              <div class="work-card-copy"><span>07 · INFRASTRUCTURE</span><h2>In-house media<br />server</h2><b>↘</b></div>
+            </a>
+          </article>
+        </section>
+
+        <section class="project-index-section page-reveal" aria-labelledby="project-index-title">
+          <div class="section-heading"><h2 id="project-index-title">More work, in the field</h2><span>01 — 12</span></div>
+          <div class="project-index-list">
+            <details class="project-detail" id="project-01">
+              <summary id="agent-diaries"><span>01</span><strong>Agent Diaries · local SDK</strong><small>GENAI</small><i>+</i></summary>
+              <div class="project-detail-body">
+                <p class="project-overview">A small, dependency-free memory layer for AI agents. It gives an agent a record of what it tried and what happened, so a later run can pick up useful context instead of starting from zero.</p>
+                <div class="project-detail-grid">
+                  <div><h3>How it works</h3><p>The agent writes a short note after a task or tool call. On a later run, it can read relevant notes, learn what already worked, and avoid repeating the same failed steps.</p></div>
+                  <div><h3>Technology</h3><ul class="tech-chips"><li>npm package</li><li>Local-first memory</li><li>No runtime dependencies</li></ul><p class="project-command"><code>npm i @swapwarick_n/agent-diaries</code></p></div>
+                </div>
+              </div>
+            </details>
+            <details class="project-detail" id="project-02">
+              <summary><span>02</span><strong>Agent Diaries · cloud core</strong><small>DEVELOPER TOOLS</small><i>+</i></summary>
+              <div class="project-detail-body">
+                <p class="project-overview">A framework-agnostic state library for cloud agents. It gives separate agents a shared place to keep persistent notes and useful context.</p>
+                <div class="project-detail-grid">
+                  <div><h3>How it works</h3><p>Agents save task notes to shared state as work progresses. Other agents can read those notes when they take over or work in parallel, helping coordinate activity across runs.</p></div>
+                  <div><h3>Technology</h3><ul class="tech-chips"><li>Cloud agent workflows</li><li>Persistent shared state</li><li>Framework-agnostic core</li></ul><p><a href="https://github.com/swapwarick/agent-diaries-core" target="_blank" rel="noreferrer">View the cloud core on GitHub ↗</a></p></div>
+                </div>
+              </div>
+            </details>
+            <details class="project-detail" id="project-03">
+              <summary><span>03</span><strong>Meraki infrastructure installation &amp; setup</strong><small>NETWORK</small><i>+</i></summary>
+              <div class="project-detail-body">
+                <p class="project-overview">Installation and setup work across Meraki network infrastructure, with an emphasis on a stable day-to-day service and a clear handover.</p>
+                <div class="project-detail-grid">
+                  <div><h3>How it works</h3><p>Start with the site and connectivity requirements, install and configure the network equipment, verify that devices and services communicate as expected, then document the setup for ongoing support.</p></div>
+                  <div><h3>Technology</h3><ul class="tech-chips"><li>Cisco Meraki infrastructure</li><li>Network configuration</li><li>Connectivity validation</li></ul></div>
+                </div>
+              </div>
+            </details>
+            <details class="project-detail" id="project-04">
+              <summary id="network-monitor"><span>04</span><strong>Network monitoring tool</strong><small>OBSERVABILITY</small><i>+</i></summary>
+              <div class="project-detail-body">
+                <p class="project-overview">A practical monitoring view for keeping track of network health and making issues easier to spot and follow up.</p>
+                <div class="project-detail-grid">
+                  <div><h3>How it works</h3><p>The tool gathers network status into one place, highlights devices or links that need attention, and gives support teams a starting point for investigation and resolution.</p></div>
+                  <div><h3>Technology</h3><ul class="tech-chips"><li>Network health monitoring</li><li>Nmap diagnostics</li><li>Wireshark troubleshooting</li></ul><p class="project-note">The specific monitoring product is not named in the résumé.</p></div>
+                </div>
+              </div>
+            </details>
+            <details class="project-detail" id="project-05">
+              <summary id="whatsapp"><span>05</span><strong>WhatsApp automation for VVIP operations</strong><small>AUTOMATION</small><i>+</i></summary>
+              <div class="project-detail-body">
+                <p class="project-overview">Automation for operational messages and repeatable coordination in a high-priority support environment, where updates need to reach the right people promptly.</p>
+                <div class="project-detail-grid">
+                  <div><h3>How it works</h3><p>A defined operational event starts a repeatable message workflow. The automation prepares or sends the relevant update and returns the response or status to the support process.</p></div>
+                  <div><h3>Technology</h3><ul class="tech-chips"><li>WhatsApp workflow automation</li><li>Operational message flows</li><li>VVIP support coordination</li></ul><p class="project-note">The messaging API and automation platform are not named in the résumé.</p></div>
+                </div>
+              </div>
+            </details>
+            <details class="project-detail" id="project-06">
+              <summary><span>06</span><strong>OneDrive data to RAG</strong><small>GENAI</small><i>+</i></summary>
+              <div class="project-detail-body">
+                <p class="project-overview">A retrieval workflow that makes documents stored in OneDrive easier to search in context, so people can ask a question instead of manually opening files one by one.</p>
+                <div class="project-detail-grid">
+                  <div><h3>How it works</h3><p>Documents are collected from OneDrive, prepared for retrieval, and searched for passages relevant to a question. Those passages are passed to the language model as context for a focused response.</p></div>
+                  <div><h3>Technology</h3><ul class="tech-chips"><li>Microsoft OneDrive</li><li>Retrieval-augmented generation</li><li>Document indexing</li><li>Llama / Mistral models</li></ul><p class="project-note">The résumé lists Llama and Mistral among the tools; the specific model used for this workflow is not named.</p></div>
+                </div>
+              </div>
+            </details>
+            <details class="project-detail" id="project-07">
+              <summary id="media-server"><span>07</span><strong>In-house media server creation &amp; maintenance</strong><small>INFRASTRUCTURE</small><i>+</i></summary>
+              <div class="project-detail-body">
+                <p class="project-overview">Created and continue to maintain an internal media server so shared media is available to the people who need it without relying on individual machines.</p>
+                <div class="project-detail-grid">
+                  <div><h3>How it works</h3><p>Media is kept on a central in-house service and made available over the internal network. Ongoing maintenance keeps the service usable and the content accessible.</p></div>
+                  <div><h3>Technology</h3><ul class="tech-chips"><li>In-house media server</li><li>Internal network delivery</li><li>Windows Server experience</li></ul><p class="project-note">The media-server software is not named in the résumé.</p></div>
+                </div>
+              </div>
+            </details>
+            <details class="project-detail" id="project-08">
+              <summary><span>08</span><strong>Offline enterprise RAG applications</strong><small>PRIVATE AI</small><i>+</i></summary>
+              <div class="project-detail-body">
+                <p class="project-overview">Private, offline retrieval applications for enterprise information. The résumé reports information retrieval about 40% faster after this work.</p>
+                <div class="project-detail-grid">
+                  <div><h3>How it works</h3><p>Enterprise documents are indexed locally. A question retrieves the most relevant passages, which are supplied to a locally run language model to generate an answer without sending the source material to a public AI service.</p></div>
+                  <div><h3>Technology</h3><ul class="tech-chips"><li>Retrieval-augmented generation</li><li>Offline / private deployment</li><li>Open-source models</li><li>Llama · Mistral</li></ul></div>
+                </div>
+              </div>
+            </details>
+            <details class="project-detail" id="project-09">
+              <summary><span>09</span><strong>Identity &amp; endpoint management</strong><small>MICROSOFT</small><i>+</i></summary>
+              <div class="project-detail-body">
+                <p class="project-overview">Administration of user identities and managed devices across Microsoft environments, with access controls designed around the organization’s security requirements.</p>
+                <div class="project-detail-grid">
+                  <div><h3>How it works</h3><p>Identity policies determine who can access company resources and under what conditions. Intune manages endpoint configuration and compliance, while Conditional Access applies access decisions using identity and device context.</p></div>
+                  <div><h3>Technology</h3><ul class="tech-chips"><li>Microsoft Entra ID</li><li>Microsoft Intune</li><li>Conditional Access</li><li>Microsoft 365</li></ul></div>
+                </div>
+              </div>
+            </details>
+            <details class="project-detail" id="project-10">
+              <summary><span>10</span><strong>Security operations &amp; threat response</strong><small>SECURITY</small><i>+</i></summary>
+              <div class="project-detail-body">
+                <p class="project-overview">Security log review, threat remediation, vulnerability checks and email protection across enterprise environments.</p>
+                <div class="project-detail-grid">
+                  <div><h3>How it works</h3><p>Review security signals and logs, investigate suspicious activity, contain or remediate threats, and strengthen the controls that reduce the chance of repeat incidents.</p></div>
+                  <div><h3>Technology</h3><ul class="tech-chips"><li>Symantec security tools</li><li>Forcepoint</li><li>Xcitium EDR</li><li>Nmap</li></ul></div>
+                </div>
+              </div>
+            </details>
+            <details class="project-detail" id="project-11">
+              <summary><span>11</span><strong>VVIP infrastructure reliability</strong><small>OPERATIONS</small><i>+</i></summary>
+              <div class="project-detail-body">
+                <p class="project-overview">Proactive monitoring and automation for critical VVIP infrastructure. The résumé reports 99.99% uptime.</p>
+                <div class="project-detail-grid">
+                  <div><h3>How it works</h3><p>Monitor critical services and infrastructure health, respond to early signs of disruption, and automate repeatable operational tasks to reduce avoidable downtime.</p></div>
+                  <div><h3>Technology</h3><ul class="tech-chips"><li>Infrastructure monitoring</li><li>Operational automation</li><li>Incident response</li></ul><p class="project-note">The monitoring and automation platforms are not named in the résumé.</p></div>
+                </div>
+              </div>
+            </details>
+            <details class="project-detail" id="project-12">
+              <summary><span>12</span><strong>SOC &amp; IT support leadership</strong><small>TEAM</small><i>+</i></summary>
+              <div class="project-detail-body">
+                <p class="project-overview">Led an eight-person SOC and IT support team. Vendor and procurement changes reduced operating costs by 20%.</p>
+                <div class="project-detail-grid">
+                  <div><h3>How it works</h3><p>Coordinate security and support work across the team, keep operational priorities moving, and review suppliers and purchasing choices to improve cost and service outcomes.</p></div>
+                  <div><h3>Technology &amp; tools</h3><ul class="tech-chips"><li>SOC operations</li><li>IT service support</li><li>Forcepoint</li><li>Xcitium EDR</li><li>Symantec</li></ul></div>
+                </div>
+              </div>
+            </details>
+          </div>
+        </section>
+        <a class="floating-avatar-link" href="./about.html" aria-label="Meet Swapnil"><img src="./assets/swapnil-avatar3d.png" alt="" /></a>
+      </main>
+      <footer class="site-footer"><span>© 2026 Swapnil Netankar</span><div class="footer-links"><a href="./about.html">About</a><a href="mailto:swap.ricky@gmail.com">Email</a><a href="./assets/Swapnil_Netankar_Resume_2026.pdf" target="_blank" rel="noreferrer">Resume ↗</a></div></footer>
+    </div>
+  </body>
+</html>
+
