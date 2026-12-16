@@ -56,13 +56,21 @@
 
   if (window.ScrollTrigger) {
     gsap.registerPlugin(window.ScrollTrigger);
-    gsap.utils.toArray(".page-reveal").forEach((item) => {
+    gsap.utils.toArray(".page-reveal:not(.work-card)").forEach((item) => {
       gsap.from(item, {
         y: 28,
         autoAlpha: 0,
         duration: 0.75,
         ease: "power2.out",
         scrollTrigger: { trigger: item, start: "top 88%", once: true }
+      });
+    });
+    gsap.utils.toArray(".work-card").forEach((card) => {
+      gsap.from(card, {
+        y: 18,
+        duration: 0.65,
+        ease: "power2.out",
+        scrollTrigger: { trigger: card, start: "top 88%", once: true }
       });
     });
     gsap.utils.toArray(".experience-entry, .project-detail").forEach((item, index) => {
@@ -75,7 +83,8 @@
       });
     });
   } else {
-    gsap.from(".page-reveal", { y: 22, autoAlpha: 0, duration: 0.65, stagger: 0.12, ease: "power2.out" });
+    gsap.from(".page-reveal:not(.work-card)", { y: 22, autoAlpha: 0, duration: 0.65, stagger: 0.12, ease: "power2.out" });
+    gsap.from(".work-card", { y: 18, duration: 0.65, stagger: 0.1, ease: "power2.out" });
   }
 
   gsap.utils.toArray(".work-card").forEach((card) => {
