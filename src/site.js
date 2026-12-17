@@ -24,11 +24,11 @@
     contactForm.addEventListener("submit", (event) => {
       event.preventDefault();
       const formData = new FormData(contactForm);
-      const sender = String(formData.get("sender") || "").trim();
-      const message = String(formData.get("message") || "").trim();
-      const subject = encodeURIComponent("A message from your portfolio");
-      const body = encodeURIComponent(`From: ${sender}\n\n${message}`);
-      window.location.href = `mailto:swap.ricky@gmail.com?subject=${subject}&body=${body}`;
+      const message = String(formData.get("text") || "").trim();
+      const prefilledText = `Hi Swapnil, I found your portfolio and wanted to connect.\n\n${message}`;
+      const whatsappUrl = new URL(contactForm.action);
+      whatsappUrl.searchParams.set("text", prefilledText);
+      window.open(whatsappUrl.toString(), "_blank", "noopener,noreferrer");
     });
   }
 
