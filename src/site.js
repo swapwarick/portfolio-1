@@ -19,17 +19,20 @@
     });
   }
 
-  const contactForm = document.querySelector("[data-contact-form]");
-  if (contactForm) {
-    contactForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const formData = new FormData(contactForm);
-      const message = String(formData.get("text") || "").trim();
-      const prefilledText = `Hi Swapnil, I found your portfolio and wanted to connect.\n\n${message}`;
-      const whatsappUrl = new URL(contactForm.action);
+  const contactMessage = document.querySelector("#contact-message");
+  const whatsappLink = document.querySelector("[data-whatsapp-link]");
+  if (contactMessage && whatsappLink) {
+    const updateWhatsAppLink = () => {
+      const message = contactMessage.value.trim();
+      const prefilledText = message
+        ? `Hi Swapnil, I found your portfolio and wanted to connect.\n\n${message}`
+        : "Hi Swapnil, I found your portfolio and wanted to connect.";
+      const whatsappUrl = new URL(whatsappLink.href);
       whatsappUrl.searchParams.set("text", prefilledText);
-      window.open(whatsappUrl.toString(), "_blank", "noopener,noreferrer");
-    });
+      whatsappLink.href = whatsappUrl.toString();
+    };
+    contactMessage.addEventListener("input", updateWhatsAppLink);
+    updateWhatsAppLink();
   }
 
   document.querySelectorAll("[data-avatar]").forEach((avatar) => {
