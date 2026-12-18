@@ -43,8 +43,10 @@
               </header>
               <div class="message-thread" aria-label="Conversation preview">
                 <span class="message-date">TODAY</span>
-                <p class="chat-bubble chat-incoming">Hi, I’m Swapnil. What would you like to discuss?<time>09:41</time></p>
-                <p class="chat-hint">Write a note below. WhatsApp will open with it ready. You’ll review and send it there.</p>
+                <p class="chat-bubble chat-incoming" data-chat-intro>Hi, I’m Swapnil. What would you like to discuss?<time>09:41</time></p>
+                <p class="chat-hint" data-chat-hint>Write a note below. WhatsApp will open with it ready. You’ll review and send it there.</p>
+                <p class="chat-bubble chat-draft" data-chat-draft aria-live="polite" hidden></p>
+                <span class="typing-status" data-typing-status aria-hidden="true"><i></i><i></i><i></i></span>
               </div>
               <div class="message-compose">
                 <label class="sr-only" for="contact-message">Your message</label>
