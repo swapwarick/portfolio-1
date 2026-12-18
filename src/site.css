@@ -26,16 +26,9 @@ button{font:inherit;color:inherit}
 .home-shell{min-height:calc(100svh - 24px)}
 .home-main{display:flex;flex:1;flex-direction:column;justify-content:center;padding:74px var(--gutter) 22px}
 .home-stage{position:relative;width:min(1240px,100%);height:clamp(405px,56vh,555px);margin:0 auto;isolation:isolate}
-.home-constellation{position:absolute;inset:0;z-index:0;width:100%;height:100%;pointer-events:none}
-.avatar-orbits{position:absolute;top:50%;left:50%;z-index:1;width:min(56vw,590px);height:auto;overflow:visible;transform:translate(-50%,-50%);pointer-events:none}
-.orbit{fill:none;stroke:rgba(58,105,174,.13);stroke-width:1}
-.orbit-one{stroke-dasharray:2 8}
-.orbit-two{stroke:rgba(58,105,174,.2);stroke-dasharray:44 13 2 13}
-.orbit-three{stroke:rgba(255,255,255,.7);stroke-dasharray:1 7}
-.orbit-beacon{fill:#3c78d4;filter:drop-shadow(0 0 5px rgba(60,120,212,.35))}
-.avatar-wrap{position:absolute;top:50%;left:50%;z-index:3;display:grid;place-items:center;width:min(38vw,480px);height:100%;transform:translate(-50%,-48%);perspective:1000px;--avatar-tilt-x:0deg;--avatar-tilt-y:0deg}
+.avatar-wrap{position:absolute;top:50%;left:50%;z-index:3;display:grid;place-items:center;width:min(38vw,480px);height:100%;transform:translate(-50%,-48%)}
 .avatar-halo{position:absolute;top:15%;left:15%;width:70%;aspect-ratio:1;border:1px solid rgba(255,255,255,.66);border-radius:50%;box-shadow:0 0 90px rgba(255,255,255,.24),inset 0 0 40px rgba(255,255,255,.22);transform:scale(.82)}
-.hero-avatar{--avatar-float:0px;--avatar-enter-y:0px;--avatar-enter-rotate:0deg;position:relative;z-index:2;display:block;width:min(28vw,345px);max-height:57vh;object-fit:contain;filter:drop-shadow(0 24px 20px rgba(26,57,96,.13));transform:perspective(1000px) rotateX(var(--avatar-tilt-x)) rotateY(var(--avatar-tilt-y)) rotateZ(var(--avatar-enter-rotate)) translateY(calc(var(--avatar-float) + var(--avatar-enter-y)));transform-origin:50% 62%;will-change:transform}
+.hero-avatar{--avatar-float:0px;--avatar-enter-y:0px;position:relative;z-index:2;display:block;width:min(28vw,345px);max-height:57vh;object-fit:contain;filter:drop-shadow(0 24px 20px rgba(26,57,96,.13));transform:translateY(calc(var(--avatar-float) + var(--avatar-enter-y)));transform-origin:50% 62%;will-change:transform}
 .avatar-shadow{position:absolute;bottom:5%;left:24%;width:52%;height:22px;border-radius:50%;background:rgba(36,62,99,.16);filter:blur(18px);transform:scaleX(.82)}
 .avatar-greeting{position:relative;z-index:6;display:flex;width:max-content;gap:8px;align-items:center;margin:0 auto 12px;padding:9px 13px;border:1px solid rgba(255,255,255,.7);border-radius:999px;background:rgba(255,255,255,.76);color:var(--ink);font-size:11px;font-weight:650;box-shadow:0 5px 24px rgba(37,71,116,.06)}
 .avatar-greeting span{color:var(--blue)}
@@ -215,7 +208,6 @@ button{font:inherit;color:inherit}
  .home-main{padding:78px 16px 16px;justify-content:center}
  .home-stage{height:clamp(330px,48vh,440px);width:100%}
  .avatar-wrap{width:78vw;max-width:380px;height:100%}
- .avatar-orbits{width:min(92vw,470px)}
  .hero-avatar{width:min(54vw,300px);max-height:42vh}
  .avatar-greeting{margin-bottom:10px;padding:8px 11px;font-size:10px}
  .floating-project{min-width:76px;gap:5px;font-size:9px}
